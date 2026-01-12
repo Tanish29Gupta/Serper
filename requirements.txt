@@ -1,0 +1,6 @@
+requests
+boto3
+openai
+pandas  # Optional, for Excel export
+openpyxl  # Optional, for Excel export
+

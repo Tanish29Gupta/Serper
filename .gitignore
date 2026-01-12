@@ -1,0 +1,32 @@
+# API Keys and Secrets
+*.env
+.env.local
+.env.*.local
+
+# Tracking files with secrets
+serper_runs_tracking.csv
+serper_runs_tracking.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Evaluation results (may contain sensitive data)
+serper_evaluation_*.json
+
